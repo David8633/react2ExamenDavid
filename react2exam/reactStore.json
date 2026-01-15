@@ -1,0 +1,128 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Laptop Developer Pro",
+      "price": 1200,
+      "stock": 10,
+      "image": "https://placehold.co/300?text=Laptop"
+    },
+    {
+      "id": "2",
+      "name": "Wireless Headphones",
+      "price": 150,
+      "stock": 25,
+      "image": "https://placehold.co/300?text=Headphones"
+    },
+    {
+      "id": "3",
+      "name": "4K Monitor 27inch",
+      "price": 300,
+      "stock": 15,
+      "image": "https://placehold.co/300?text=Monitor"
+    },
+    {
+      "id": "4",
+      "name": "Mechanical Keyboard",
+      "price": 80,
+      "stock": 50,
+      "image": "https://placehold.co/300?text=Keyboard"
+    }
+  ],
+  "orders": [
+    {
+      "id": "0ade",
+      "total": 150,
+      "items": [
+        {
+          "id": "1",
+          "name": "Laptop Developer Pro",
+          "price": 1200,
+          "stock": 10,
+          "image": "https://placehold.co/300?text=Laptop",
+          "quantity": 4
+        },
+        {
+          "id": "2",
+          "name": "Wireless Headphones",
+          "price": 150,
+          "stock": 25,
+          "image": "https://placehold.co/300?text=Headphones",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "acbb",
+      "total": 150,
+      "items": [
+        {
+          "id": "1",
+          "name": "Laptop Developer Pro",
+          "price": 1200,
+          "stock": 10,
+          "image": "https://placehold.co/300?text=Laptop",
+          "quantity": 4
+        },
+        {
+          "id": "2",
+          "name": "Wireless Headphones",
+          "price": 150,
+          "stock": 25,
+          "image": "https://placehold.co/300?text=Headphones",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "314a",
+      "total": 400,
+      "items": [
+        {
+          "id": "1",
+          "name": "Laptop Developer Pro",
+          "price": 1200,
+          "stock": 10,
+          "image": "https://placehold.co/300?text=Laptop",
+          "quantity": 1
+        },
+        {
+          "id": "4",
+          "name": "Mechanical Keyboard",
+          "price": 80,
+          "stock": 50,
+          "image": "https://placehold.co/300?text=Keyboard",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "15d6",
+      "total": 1200,
+      "items": [
+        {
+          "id": "1",
+          "name": "Laptop Developer Pro",
+          "price": 1200,
+          "stock": 10,
+          "image": "https://placehold.co/300?text=Laptop",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "6886",
+      "total": 12000,
+      "items": [
+        {
+          "id": "1",
+          "name": "Laptop Developer Pro",
+          "price": 1200,
+          "stock": 10,
+          "image": "https://placehold.co/300?text=Laptop",
+          "quantity": 10
+        }
+      ]
+    }
+  ]
+}
